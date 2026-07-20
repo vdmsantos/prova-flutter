@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255719735657",
+    "project_id": "task-radar-senai",
+    "storage_bucket": "task-radar-senai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255719735657:android:96b4509325adf9150f7df8",
+        "android_client_info": {
+          "package_name": "br.senai.sc.task_radar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZxUwxER6EKSM5HesRDFIiZ110o9h1qy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
